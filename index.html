@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LunaStyle | Premium Clothing</title>
+    <meta
+      name="description"
+      content="Explore premium fashion for every season with LunaStyle."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#">LunaStyle</a>
+      <nav class="nav-links">
+        <a href="#new">New In</a>
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <input
+          id="searchInput"
+          type="search"
+          placeholder="Search styles"
+          aria-label="Search products"
+        />
+        <button id="cartToggle" class="cart-btn" aria-label="Open cart">
+          Cart <span id="cartCount">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="new">
+        <div class="hero-copy">
+          <p class="eyebrow">New Season • 2026 Collection</p>
+          <h1>Elevated essentials for every day.</h1>
+          <p>
+            Discover modern silhouettes, premium fabrics, and effortless layers
+            made to move with your lifestyle.
+          </p>
+          <div class="hero-actions">
+            <a href="#shop" class="primary-btn">Shop Now</a>
+            <a href="#about" class="secondary-btn">Why LunaStyle</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <strong>4.9/5</strong>
+              <span>Rated by 12k+ shoppers</span>
+            </div>
+            <div>
+              <strong>24h</strong>
+              <span>Express dispatch</span>
+            </div>
+            <div>
+              <strong>Free</strong>
+              <span>Returns on first order</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="collections">
+        <article class="card">
+          <h3>Minimal Layers</h3>
+          <p>Clean tailoring for polished everyday dressing.</p>
+        </article>
+        <article class="card">
+          <h3>Weekend Edit</h3>
+          <p>Relaxed staples with a luxe finish.</p>
+        </article>
+        <article class="card">
+          <h3>Evening Glow</h3>
+          <p>Statement pieces for a confident night out.</p>
+        </article>
+      </section>
+
+      <section class="products-section" id="shop">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Curated picks</p>
+            <h2>Shop the latest arrivals</h2>
+          </div>
+          <div class="filters" id="filterButtons">
+            <button class="filter-btn active" data-category="All">All</button>
+            <button class="filter-btn" data-category="Women">Women</button>
+            <button class="filter-btn" data-category="Men">Men</button>
+            <button class="filter-btn" data-category="Accessories">Accessories</button>
+          </div>
+        </div>
+        <div id="productsGrid" class="products-grid"></div>
+      </section>
+
+      <section class="about" id="about">
+        <div>
+          <p class="eyebrow">Why shoppers love us</p>
+          <h2>Designed for comfort, crafted for confidence.</h2>
+        </div>
+        <div class="about-points">
+          <div>
+            <strong>Premium materials</strong>
+            <p>Soft-touch fabrics and refined finishes in every piece.</p>
+          </div>
+          <div>
+            <strong>Smart styling</strong>
+            <p>Versatile wardrobe staples that work from work to weekend.</p>
+          </div>
+          <div>
+            <strong>Easy shopping</strong>
+            <p>Fast delivery, secure checkout, and 24/7 support.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="newsletter" id="contact">
+        <div>
+          <p class="eyebrow">Stay in the loop</p>
+          <h2>Get first access to launch drops and offers.</h2>
+        </div>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Enter your email" />
+          <button class="primary-btn" type="submit">Join Now</button>
+        </form>
+      </section>
+    </main>
+
+    <aside id="cartDrawer" class="cart-drawer" aria-label="Shopping cart">
+      <div class="cart-header">
+        <h3>Your Cart</h3>
+        <button id="closeCart" class="icon-btn" aria-label="Close cart">×</button>
+      </div>
+      <div id="cartItems" class="cart-items"></div>
+      <div class="cart-footer">
+        <div class="total-row">
+          <span>Total</span>
+          <strong id="cartTotal">$0</strong>
+        </div>
+        <button id="checkoutButton" class="primary-btn">Checkout</button>
+      </div>
+    </aside>
+
+    <div id="overlay" class="overlay"></div>
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
